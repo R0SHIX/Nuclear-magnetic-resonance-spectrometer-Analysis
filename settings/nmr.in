@@ -1,0 +1,8 @@
+testdata.dat # Name of NMR input file
+1000.0         # Baseline adjustment
+1e-8         # Tolerance for numerical algorithms
+2            # Type of Filter (0=none, 1=boxcar, 2=SG)
+5            # Size of boxcar or SG filter (should be odd, see below)
+30           # Number of passes for the filter (ignored if Filter=0)
+0            # Integration Technique (0=Newton-Cotes, 1=Romberg, 2=Adaptive, 3=Quadrature)
+analysis.txt # Name of output file
